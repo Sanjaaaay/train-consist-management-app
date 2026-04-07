@@ -1,4 +1,4 @@
-public import java.util.HashSet;
+import java.util.HashSet;
 
 public class TrainConsistUC3 {
 
@@ -21,6 +21,4 @@ public class TrainConsistUC3 {
         System.out.println("\nUnique Bogie IDs in Train:");
         System.out.println(bogieIDs);
     }
-} {
-    
 }
